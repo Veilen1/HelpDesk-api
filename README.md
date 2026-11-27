@@ -13,6 +13,10 @@ El repositorio contiene **dos proyectos desplegables por separado**:
 
 > **Swagger (producción):** [help-desk-api-inky.vercel.app/docs](https://help-desk-api-inky.vercel.app/docs) ·
 > **Health check:** [`/health`](https://help-desk-api-inky.vercel.app/health)
+>
+> **Demo pública:** [helpdeskclient.vercel.app](https://helpdeskclient.vercel.app) — cuenta
+> `demo@helpdesk.com` / `Demo2026!` (rol **AGENT**). El botón **Entrar como demo** abre la
+> bandeja sin escribir credenciales.
 
 ---
 
@@ -140,13 +144,17 @@ npx prisma db push
 npm run db:seed
 ```
 
-Usuarios creados por el seed:
+Usuarios creados por `db:seed` (desarrollo local):
 
 | Rol | Correo | Contraseña |
 | --- | --- | --- |
 | Admin | `admin@helpdesk.com` | `Password123!` |
 | Agente | `agent@helpdesk.com` | `Password123!` |
 | Cliente | `customer@helpdesk.com` | `Password123!` |
+
+> **En producción no publiques el admin.** Corré `npm run db:seed:demo`: crea la cuenta
+> pública `demo@helpdesk.com` (AGENT), siembra tickets de ejemplo con comentarios y auditoría,
+> limpia datos de prueba y rota la contraseña del admin si todavía es la del seed.
 
 ### 4. Iniciar la API
 

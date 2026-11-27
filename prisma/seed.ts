@@ -19,7 +19,7 @@ async function main(): Promise<void> {
     update: {},
     create: {
       email: 'admin@helpdesk.com',
-      name: 'System Admin',
+      name: 'Administrador',
       role: Role.ADMIN,
       password: passwordHash,
     },
@@ -30,7 +30,7 @@ async function main(): Promise<void> {
     update: {},
     create: {
       email: 'agent@helpdesk.com',
-      name: 'Support Agent',
+      name: 'Agente de Soporte',
       role: Role.AGENT,
       password: passwordHash,
     },
@@ -41,7 +41,7 @@ async function main(): Promise<void> {
     update: {},
     create: {
       email: 'customer@helpdesk.com',
-      name: 'John Customer',
+      name: 'Juan Pérez',
       role: Role.CUSTOMER,
       password: passwordHash,
     },
@@ -86,7 +86,7 @@ async function main(): Promise<void> {
             {
               authorId: agent.id,
               content:
-                'Hola John, estamos revisando la sesión de tu usuario. Te avisamos en breve.',
+                'Hola Juan, estamos revisando la sesión de tu usuario. Te avisamos en breve.',
             },
           ],
         },
